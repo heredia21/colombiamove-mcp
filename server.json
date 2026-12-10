@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.colombiamove/marketplace",
+  "title": "Colombia Move — Live Colombia Transit, Utilities & Marketplace",
+  "description": "Live Colombia transit, pico y placa, TRM, outages, lunch menus, 2026 calculators & free classifieds.",
+  "version": "3.5.0",
+  "websiteUrl": "https://colombiamove.com/ai",
+  "repository": {
+    "url": "https://github.com/heredia21/colombiamove-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://colombiamove.com/icons/pwa/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://colombiamove.com/icons/pwa/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://colombiamove.com/mcp"
+    }
+  ]
+}
